@@ -4,8 +4,8 @@ b = int(input("Enter second number:"))
 op = input("operation(+,-,/,*) :")
 
 if op == "+":
-    total = a + b
-    print(f"Sum of number {a} and {b} is {total}")
+    sum = a + b
+    print(f"Sum of number {a} and {b} is {sum}")
 
 elif op =="-":
         sub = a - b
@@ -24,5 +24,3 @@ elif op =="*":
 
 else:
     print(f"Given operator is invalid.")
-
-    
